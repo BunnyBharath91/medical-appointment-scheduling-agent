@@ -1,0 +1,42 @@
+[
+  {
+    "category": "clinic_details",
+    "title": "Location and Directions",
+    "content": "HealthCare Plus Clinic is located at 123 Wellness Ave, Suite 400, New York, NY 10001. Paid parking is available in the attached garage and the clinic is a 5-minute walk from the 34th Street–Hudson Yards subway station."
+  },
+  {
+    "category": "clinic_details",
+    "title": "Hours of Operation",
+    "content": "We are open Monday through Friday from 8:00 AM to 6:00 PM and Saturdays from 9:00 AM to 2:00 PM."
+  },
+  {
+    "category": "insurance_billing",
+    "title": "Accepted Insurance",
+    "content": "We accept most major insurance plans including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare. Self-pay patients are welcome."
+  },
+  {
+    "category": "insurance_billing",
+    "title": "Payment Methods",
+    "content": "We accept credit/debit cards, HSA/FSA cards, Apple Pay, and personal checks. Copays are due at check-in."
+  },
+  {
+    "category": "visit_preparation",
+    "title": "First Visit Checklist",
+    "content": "Please bring a government-issued ID, insurance card, medication list, and any recent lab results. Arrive 15 minutes early for paperwork."
+  },
+  {
+    "category": "policies",
+    "title": "Cancellation Policy",
+    "content": "Please cancel or reschedule at least 24 hours in advance to avoid a $35 late cancellation fee."
+  },
+  {
+    "category": "policies",
+    "title": "Late Arrival Policy",
+    "content": "If you are more than 10 minutes late we may need to shorten your visit or reschedule to keep other patients on time."
+  },
+  {
+    "category": "policies",
+    "title": "COVID-19 Protocols",
+    "content": "Masks are optional for patients without symptoms. If you have respiratory symptoms, please wear a mask and call before arrival."
+  }
+]

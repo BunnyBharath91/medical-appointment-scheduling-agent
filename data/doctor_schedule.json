@@ -1,0 +1,19 @@
+{
+  "timezone": "Asia/Kolkata",
+  "working_hours": {
+    "monday": {"start": "08:00", "end": "18:00"},
+    "tuesday": {"start": "08:00", "end": "18:00"},
+    "wednesday": {"start": "08:00", "end": "18:00"},
+    "thursday": {"start": "08:00", "end": "18:00"},
+    "friday": {"start": "08:00", "end": "18:00"},
+    "saturday": {"start": "09:00", "end": "14:00"},
+    "sunday": null
+  },
+  "appointment_types": {
+    "consultation": 30,
+    "followup": 15,
+    "physical": 45,
+    "specialist": 60
+  },
+  "existing_appointments": []
+}
