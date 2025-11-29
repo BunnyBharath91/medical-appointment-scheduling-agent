@@ -2,7 +2,6 @@
 
 Conversational assistant that helps patients schedule, reschedule, or cancel medical appointments through a real Calendly integration. The backend orchestrates scheduling logic, FAQ retrieval, and booking confirmation while the React frontend offers a patient-friendly chat UI.
 
-![Architecture Diagram](architecture_diagram.png)
 
 ## Key Features
 
